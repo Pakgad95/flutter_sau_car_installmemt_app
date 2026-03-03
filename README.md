@@ -1,16 +1,10 @@
 # flutter_sau_car_installmemt_app
+## Mobile Application with flutter/dart
+## แอปพิเคชั่นคำนวนดอกเบี้ยการผ่อนรถยนต์
 
-A new Flutter project.
+<kbd> <img width="1008" height="1284" alt="localhost_51949_ (1)" src="https://github.com/user-attachments/assets/8933a77d-589b-42e4-a63d-4c359796f415" />
+ </kbd>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<kbd><img width="844" height="1284" alt="localhost_51949_" src="https://github.com/user-attachments/assets/189d88f2-b133-4b1e-bf0b-be08e83d41a6" /></kbd>
 
-## Getting Started
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
